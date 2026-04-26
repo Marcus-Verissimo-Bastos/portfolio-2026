@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Escolar - Marcus Bastos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <div class="area-fundo">
+        <ul class="circles">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Port<span class="glow-text">fólio</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Início</a>
+                <a href="#sobre">Sobre Mim</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#atividades">Atividades</a>
+                <a href="#curriculo">Currículo</a>
+                <button class="btn-contato" onclick="window.location.href='contato.html'">Contato</button>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="sobre" class="sobre section-padding">
+        <div class="contato-container container glass-panel scroll-reveal3">
+            <h2 class="titulo-secao">Entre em <span class="glow-text">Contato</span></h2>
+            <div class="contato-container2">
+                <div class="contato-inputs">
+                    <input type="text" id="nome" placeholder="Nome">
+                    <input type="email" id="email" placeholder="E-mail">
+                    <input class="mensagem-input" id="mensagem" type="text" placeholder="Mensagem">
+
+                </div>     
+                <div class="contato-button">
+                    <button onclick="enviarEmail()">Enviar</button>
+                </div>     
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Marcus Bastos &copy;. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://github.com/Marcus-Verissimo-Bastos/Marcus-Verissimo-Bastos"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/marcus-bastos/"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="contato.js"></script>
+</body>
+</html>

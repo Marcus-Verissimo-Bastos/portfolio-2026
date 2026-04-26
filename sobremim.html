@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Escolar - Marcus Bastos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <div class="area-fundo">
+        <ul class="circles">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Port<span class="glow-text">fólio</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Início</a>
+                <a href="#sobre">Sobre Mim</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#atividades">Atividades</a>
+                <a href="#curriculo">Currículo</a>
+                <button class="btn-contato" onclick="window.location.href='contato.html'">Contato</button>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero fullscreen center-content">
+        <div class="container hero-content scroll-reveal2">
+            <div class="perfil-container">
+                <div class="perfil-glow"></div>
+                <img src="assets/Design sem nome.png" alt="Foto de Perfil" class="foto-perfil">
+            </div>
+            <h1 class="titulo-principal">"Somos tão jovens para ficar calados dentro <span class="gradient-text">dessa  caixa</span>"</h1>
+            <p class="subtitulo">- <a href="https://youtu.be/0pZLelWVl5g?si=ii2BvyS1N_cPrRMn">Medo de Quase Nada</a>, LEALL</p>
+        </div>
+        <div class="scrolldown">
+            <div class="chevrons">
+                <div class="chevrondown"></div>
+                <div class="chevrondown"></div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="gostos" class="secao-gostos center-content">
+        <div class="container scroll-reveal2">
+            <h2 class="titulo-secao">Um pouco mais <span class="gradient-text">sobre mim</span></h2>
+            
+            <div class="gostos-grid">
+                <div class="gosto-item">
+                    <div class="gosto-cabecalho" onclick="toggleGosto(this)">
+                        <div class="icone-titulo">
+                            <i class="fas fa-headphones"></i>
+                            <h3>Música</h3>
+                        </div>
+                        <i class="fas fa-chevron-down seta"></i>
+                    </div>
+                    <div class="gosto-detalhes">
+                        <p>A música está profundamente presente no meu dia a dia. Sou apaixonado por ela, pois consigo associar diferentes momentos da minha vida a músicas específicas, o que torna cada lembrança ainda mais marcante. Além disso, encontro na música uma grande fonte de inspiração, seja para refletir, me motivar ou simplesmente aproveitar o momento.</p>
+                        <p class="destaque-sobre-mim">Cantores Favoritos: <span class="glow-text">Yunk Vino, Tchelo, LEALL e Teto</span> </p>
+                        <button class="btn-contato" onclick="window.location.href='https://open.spotify.com/user/31hswrur5mnaagk3bdp74oico6we'">Meu perfil Spotify</button>
+                    </div>
+                </div>
+
+                <div class="gosto-item">
+                    <div class="gosto-cabecalho" onclick="toggleGosto(this)">
+                        <div class="icone-titulo">
+                            <i class="fas fa-basketball-ball"></i>
+                            <h3>Esportes</h3>
+                        </div>
+                        <i class="fas fa-chevron-down seta"></i>
+                    </div>
+                    <div class="gosto-detalhes">
+                        <p>Os esportes sempre fizeram parte da minha vida desde a infância. Hoje, representam para mim um importante momento de lazer, descontração e bem-estar. Tenho um interesse especial por artes marciais e futebol, mas gosto de experimentar e praticar diversos esportes, valorizando tanto a atividade física quanto a diversão que eles proporcionam.</p>
+                        <p>Esportes Favoritos: <span class="glow-text">Judô, Brazilian Jiu Jitsu, Futebol e Tênis</span></p>
+                    </div>
+                </div>
+
+                <div class="gosto-item">
+                    <div class="gosto-cabecalho" onclick="toggleGosto(this)">
+                        <div class="icone-titulo">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Programação</h3>
+                        </div>
+                        <i class="fas fa-chevron-down seta"></i>
+                    </div>
+                    <div class="gosto-detalhes">
+                        <p>A programação entrou na minha vida aos 11 anos, quando comecei desenvolvendo jogos em LUA no Roblox. Desde então, fui me aprofundando cada vez mais e descobrindo uma verdadeira paixão pela área. Já realizei diversos cursos e sigo em constante aprendizado, com o objetivo de construir uma carreira sólida no setor de tecnologia.</p>
+                        <p>Linguagens Favoritas: <span class="glow-text">Python, LUA e JS</span></p>
+                    </div>
+                </div>
+
+                <div class="gosto-item">
+                    <div class="gosto-cabecalho" onclick="toggleGosto(this)">
+                        <div class="icone-titulo">
+                            <i class="fas fa-gamepad"></i>
+                            <h3>Hobbies</h3>
+                        </div>
+                        <i class="fas fa-chevron-down seta"></i>
+                    </div>
+                    <div class="gosto-detalhes">
+                        <p>Valorizo muito os momentos de convivência. Gosto de sair com amigos, passar tempo de qualidade com minha família e aproveitar experiências como ir a restaurantes, bares, festas ou à praia. Mais do que o lugar em si, o que realmente importa para mim é a companhia e as conexões que construo ao longo desses momentos.</p>
+                        <p>Hobbies Favoritos: <span class="glow-text">Sair com amigos, passar tempo em família, ir para restaurantes, ir para praia</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+<section id="galeria" class="secao-galeria center-content">
+        <div class="container scroll-reveal2">
+            <h2 class="titulo-secao">Minha <span class="gradient-text">Galeria</span></h2>
+            
+            <div class="carrossel-container">
+                <button class="carrossel-btn prev" onclick="mudarImagem(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carrossel-imagem-wrapper">
+                    <img src="assets/Design sem nome.png" alt="Foto da Galeria" class="carrossel-img" id="imagem-carrossel">
+                </div>
+
+                <button class="carrossel-btn next" onclick="mudarImagem(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="trajetoria" class="secao-timeline center-content">
+        <div class="container scroll-reveal2">
+            <h2 class="titulo-secao">Minha <span class="gradient-text">Trajetória</span></h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-ano glow-text">2009</span>
+                        <h3>Nasci</h3>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-ano glow-text">2012</span>
+                        <h3>Iniciei no judô</h3>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-ano glow-text">2020</span>
+                        <h3>Iniciei na programação e Des. de jogos</h3>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-ano glow-text">2021</span>
+                        <h3>Introdução à Modelagem 3D</h3>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-ano glow-text">2022</span>
+                        <h3>Introdução ao Python e Des. Web</h3>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-ano glow-text">2023</span>
+                        <h3>Aprofundamento em Python</h3>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-ano glow-text">2024</span>
+                        <h3>Início do Ensino Técnico de Análise e Desenvolvimento de Sistemas</h3>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot glow-dot glow-text"></div>
+                    <div class="timeline-content border-glow">
+                        <span class="timeline-ano glow-text">2026</span>
+                        <h3>Em andamento...</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="habilidades-section">
+        <div class="container scroll-reveal2">
+            <h2 class="titulo-secao"><i> Espero que tenha conseguido me <span class="glow-text">conhecer melhor!</i></span></h2>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Marcus Bastos &copy;. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://github.com/Marcus-Verissimo-Bastos/Marcus-Verissimo-Bastos"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/marcus-bastos/"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="script-sobremim.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Escolar - Marcus Bastos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <div class="area-fundo">
+        <ul class="circles">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Port<span class="glow-text">fólio</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Início</a>
+                <a href="#sobre">Sobre Mim</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#atividades">Atividades</a>
+                <a href="#curriculo">Currículo</a>
+                <button class="btn-contato" onclick="window.location.href='contato.html'">Contato</button>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero fullscreen center-content">
+        <div class="container hero-content scroll-reveal">
+            <div class="perfil-container">
+                <div class="perfil-glow"></div>
+                <img src="assets/Design sem nome.png" alt="Foto de Perfil" class="foto-perfil">
+            </div>
+            <h1 class="titulo-principal">Olá, eu sou o <span class="gradient-text">Marcus</span></h1>
+            <p class="subtitulo">Jovem Aprendiz em Sucesso do Cliente na Checklist Fácil | Estudante de Desenvolvimento de Sistemas | Futuro Programador</p>
+            <div class="hero-btns">
+                <a href="#atividades" class="btn btn-primary">Ver Projetos</a>
+                <a href="#sobre" class="btn btn-secondary">Saiba Mais</a>
+            </div>
+        </div>
+        <div class="scrolldown">
+            <div class="chevrons">
+                <div class="chevrondown"></div>
+                <div class="chevrondown"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre section-padding">
+        <div class="container glass-panel scroll-reveal">
+            <h2 class="titulo-secao">Sobre <span class="glow-text">Mim</span></h2>
+            <div class="sobre-grid">
+                <div class="sobre-texto">
+                    <p>Estudante de Desenvolvimento de Sistemas no Sesi Senai e Jovem Aprendiz na Checklist Fácil. Tenho interesse em tecnologia desde cedo. Comecei a programar aos 11 anos e sigo me desenvolvendo em áreas como software, design e edição.
+</p>
+                    <p>Sou fluente em inglês, alcancei o nível intermediário em francês e já fui atleta de judô, o que me ensinou muito sobre disciplina e trabalho em equipe. Busco construir uma carreira como programador e, no futuro, empreender com projetos que unam tecnologia, inovação e impacto positivo no mundo.
+
+</p>
+                </div>
+                <div class="sobre-stats">
+                    <div class="stat-item"><i class="fas fa-book-open"></i> <span>7 Matérias</span></div>
+                    <div class="stat-item"><i class="fas fa-project-diagram"></i> <span>12 Projetos no Portfolio</span></div>
+                    <div class="stat-item"><i class="fas fa-award"></i> <span>20+ Conquistas</span></div>
+                </div>
+            </div>
+            <div class="saiba-mais">
+                <button class="btn-contato" onclick="window.location.href='sobremim.html'">Saiba Mais</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="habilidades-section">
+        <div class="container">
+            <h2 class="titulo-secao scroll-reveal">Minhas <span class="glow-text">Habilidades</span></h2>
+            <div class="tech-icons">
+                <i class="devicon-python-plain" title="Python"></i>
+                <i class="devicon-html5-plain" title="HTML"></i>
+                <i class="devicon-css3-plain" title="CSS"></i>
+                <i class="devicon-javascript-plain" title="JavaScript"></i>
+                <i class="devicon-mysql-plain" title="SQL (MySQL)"></i>
+                <i class="devicon-lua-plain" title="Lua"></i>
+                <i class="devicon-postgresql-plain" title="Postgresql"></i>
+                <i class="devicon-figma-plain" title="Figma"></i>
+                <i class="devicon-canva-plain" title="Canva"></i>
+                <i class="devicon-blender-plain" title="Blender"></i>
+                <i class="devicon-github-plain" title="Github"></i>
+                <i class="devicon-mongodb-plain" title="MongoDB"></i>
+            </div>
+        </div>
+    </section>
+
+    <div id="painelOverlay" class="overlay">
+        
+        <div class="painel-conteudo">
+            
+            <div class="painel-header">
+                <h2 class="glow-text">Título da Atividade</h2>
+                <button id="fecharPainelBtn" class="btn-fechar">&times;</button>
+            </div>
+
+            <div class="painel-body">
+                <div class="habilidades ">
+                    <span><b>Matéria</b></span>
+                </div>
+                <p class="descricao">
+                    Esta é a descrição detalhada da atividade. Aqui você explica o contexto, o que precisa ser feito e os critérios de entrega. O texto pode ser longo, pois o painel tem rolagem (scroll) interna.
+                </p>
+
+                <div class="critica-container" style="margin-bottom: 20px;">
+                <h5 style="color: var(--primary-orange); margin-bottom: 10px;">Crítica / Reflexão:</h5>
+                <p class="critica-texto" style="color: white; line-height: 1.6;"></p>
+                </div>
+                <div class="habilidades">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+
+                <div class="imagens">
+                    <img src="https://via.placeholder.com/600x200" alt="Exemplo da atividade">
+                </div>
+
+                <div class="anexos">
+                    <strong>Arquivos Anexados:</strong>
+                    <ul>
+                        <li>📄 documento-requisitos.pdf</li>
+                        <li>🖼️ layout-referencia.png</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="painel-footer">
+                <button id="btnBaixarAnexos" class="btn-contato" ><i class="fa-solid fa-download"></i> Baixar/Acessar Anexos</button>
+            </div>
+
+        </div>
+    </div>
+
+    <section id="atividades" class="atividades section-padding">
+
+        <div class="container">
+            <h2 class="titulo-secao scroll-reveal">Minhas <span class="glow-text">Atividades</span></h2>
+
+            <div class="filtros-container scroll-reveal glass-panel">
+                <div class="filtro-grupo">
+                    <h3>Matéria:</h3>
+                    <div class="botoes-filtro" data-filter-group="materia">
+                        <button class="filter-btn active" data-filter="all">Todas</button>
+                        <button class="filter-btn" data-filter="linguagens">Linguagens</button>
+                        <button class="filter-btn" data-filter="natureza">Natureza</button>
+                        <button class="filter-btn" data-filter="humanas">Humanas</button>
+                        <button class="filter-btn" data-filter="matematica">Matemática</button>
+                        <button class="filter-btn" data-filter="banco-de-dados">Banco de Dados</button>
+                        <button class="filter-btn" data-filter="modelagem-de-sistemas">Modelagem de Sistemas</button>
+                        <button class="filter-btn" data-filter="iot">IoT</button>
+                    </div>
+                </div>
+                <div class="filtro-grupo">
+                    <h3>Trimestre:</h3>
+                    <div class="botoes-filtro" data-filter-group="trimestre">
+                        <button class="filter-btn active" data-filter="all">Todos</button>
+                        <button class="filter-btn" data-filter="t1">1º Tri</button>
+                        <button class="filter-btn" data-filter="t2">2º Tri</button>
+                        <button class="filter-btn" data-filter="t3">3º Tri</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid">
+                
+        </div>
+    </section>
+
+    <section id="portfolios-antigos" class="section-padding">
+        <div class="container">
+            <h2 class="titulo-secao scroll-reveal">Portfólios <span class="glow-text">Antigos</span></h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-muted);">Confira a minha evolução acompanhando os meus primeiros projetos e portfólios.</p>
+            
+            <div class="portfolio-grid" style="display: flex; gap: 30px; justify-content: center; flex-wrap: wrap;">
+                
+                <div class="card glass-panel scroll-reveal" style="max-width: 400px; width: 100%;">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="badge">Canva Sites</span>
+                        <h3 style="margin-top: 15px;">Primeiro Portfólio</h3>
+                        <p>Veja como foi minha primeira experiência construindo um portfólio e organizando minhas ideias usando a plataforma do Canva.</p>
+                        <a href="https://canva.link/vf60ohvdxx266en" target="_blank" class="btn-card">
+                            Acessar Portfólio <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card glass-panel scroll-reveal" style="max-width: 400px; width: 100%;">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <span class="badge">Google Sites</span>
+                        <h3 style="margin-top: 15px;">Segundo Portfólio</h3>
+                        <p>Meu desenvolvimento em estruturação web continuou através do Google Sites, onde pude explorar novas formas de apresentar meus trabalhos.</p>
+                        <a href="https://sites.google.com/estudante.sesisenai.org.br/portfolio-marcus-2b/sobre-mim" target="_blank" class="btn-card">
+                            Acessar Portfólio <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="curriculo" class="curriculo-section">
+        <div class="container">
+            
+            <h2 class="titulo-secao scroll-reveal">Meu <span class="glow-text">Currículo</span></h2>
+            <div class="curriculo-btn"><button onclick="window.open('assets/Currículo.pdf')" class="icon-button"><i class="fa-solid fa-download"></i><a href="assets/Currículo.pdf" download="">Download</a></button></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Marcus Bastos &copy;. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://github.com/Marcus-Verissimo-Bastos/Marcus-Verissimo-Bastos"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/marcus-bastos/"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
