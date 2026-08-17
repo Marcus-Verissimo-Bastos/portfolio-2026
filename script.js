@@ -186,7 +186,40 @@ document.addEventListener('DOMContentLoaded', () => {
             habilidades: ["--"],
             arquivos: ["https://drive.google.com/drive/folders/1-aqlpwAhWJ8hCDIKxfDM6OfTFHXU6bs2?usp=drive_link"],
             critica: "Achei o VYBE interessante por tornar as recomendações mais confiáveis e úteis para usuários e estabelecimentos."
-        }
+        },
+        {
+            id: "ATIVIDADE-13",
+            materia: "Natureza",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Mural interativo",
+            descricao: "Nesta atividade, participei da criação de um cartaz sobre a poluição, seus impactos ambientais e seus efeitos na saúde, destacando a importância da preservação do meio ambiente.",
+            foto: "assets/mural.jpg",
+            habilidades: ["C2 –Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica; H11 – Empregar procedimentos e práticas de observação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza; C3 – Determinar os impactos das ações humanas nos ambientes, identificando suas causas e propondo soluções para a sua redução; H15 – Comparar propostas de intervenção ambiental aplicando conhecimentos científicos e tecnológicos, observando os riscos e benefícios de sua implementação; H18 – Identificar situações de risco ambiental na cidade onde reside; C4 - Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais; H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva."],
+            arquivos: ["https://drive.google.com/file/d/1onvzTYeCPNKC020TsbtdFEJUDEUraAbj/view?usp=sharing"],
+            critica: "A atividade ajudou na conscientização sobre a poluição e a preservação do meio ambiente."
+        },
+        {
+            id: "ATIVIDADE-14",
+            materia: "Natureza",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "CARTILHA ELETRICIDADE E O CORPO HUMANO",
+            descricao: "Nesta atividade, desenvolvemos uma cartilha sobre os efeitos da eletricidade no corpo humano, seus riscos, formas de prevenção e aplicações na saúde, utilizando textos e imagens de forma simples e acessível.",
+            foto: "assets/cartilha.png",
+            habilidades: ["C1 - Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo; H3 - Inferir significado de termos técnico-científicos em textos de instrumentação ou de divulgação científica; H4 - Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito; C2 - Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica; H12 - Relacionar informações para construir modelos em ciência e tecnologia; C4 - Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais; H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva."],
+            arquivos: ["https://drive.google.com/drive/folders/15FBuCzd_8c0-BjL8YuoKNmSpsxfo19Lf?usp=sharing"],
+            critica: "A atividade me ajudou a entender os riscos da eletricidade e a importância da segurança, além de melhorar minha pesquisa e trabalho em equipe."
+        },
+        {
+            id: "ATIVIDADE-15",
+            materia: "Natureza",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Seminário sobre Estequiometria na Indústria",
+            descricao: "Nesta atividade, estudamos como a estequiometria é utilizada na produção de ácido sulfúrico e sua importância nas áreas de fertilizantes e mineração. Também analisamos seu processo de fabricação, evolução industrial e a necessidade de controlar as emissões atmosféricas.",
+            foto: "assets/producao.png",
+            habilidades: ["C2 - Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica; H6 - Compreender os conceitos relacionados à Física em seus diferentes ramos: Astronomia, Mecânica, Acústica, Óptica, Termologia, Calorimetria, Ondulatória, Eletricidade, Magnetismo e Física Moderna e Nuclear; H7 - Compreender os conceitos relacionados à Química nos seus diferentes ramos: Físico-química, Química orgânica e Química Geral; H9 - Explicar os conceitos de energia, matéria, vida e transformação para explicar fenômenos naturais e procedimentos tecnológicos."],
+            arquivos: ["https://canva.link/jmdliqk4r1o3rie"],
+            critica: "A atividade me ajudou a entender melhor a aplicação da estequiometria na indústria e sua importância na produção de ácido sulfúrico, além de ampliar meus conhecimentos sobre sustentabilidade e controle da poluição."
+        },
     ];
 
     const containerGrid = document.getElementById('portfolio-grid');
