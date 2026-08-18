@@ -220,6 +220,61 @@ document.addEventListener('DOMContentLoaded', () => {
             arquivos: ["https://canva.link/jmdliqk4r1o3rie"],
             critica: "A atividade me ajudou a entender melhor a aplicação da estequiometria na indústria e sua importância na produção de ácido sulfúrico, além de ampliar meus conhecimentos sobre sustentabilidade e controle da poluição."
         },
+        {
+            id: "ATIVIDADE-16",
+            materia: "Humanas",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Dossiê Histórico com Análise de Fonte Primária",
+            descricao: "Nesta atividade, elaboramos um dossiê histórico sobre a Crise de 1929 e a Grande Depressão, pesquisando seu contexto, impactos e analisando uma fonte primária para compreender diferentes perspectivas do período.",
+            foto: "assets/dossie.png",
+            habilidades: ["--"],
+            arquivos: ["https://docs.google.com/document/d/17sEgpsiB3LLpR90JmvEdeURheFPoDFl7YgSXq8zYRz4/edit?usp=sharing    "],
+            critica: "A atividade foi importante para compreender melhor o contexto da Crise de 1929 e a Grande Depressão. A análise da fonte primária também ajudou a desenvolver uma visão mais crítica sobre os acontecimentos e diferentes perspectivas do período."
+        },
+        {
+            id: "ATIVIDADE-17",
+            materia: "Humanas",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Cinema e Totalitarismo",
+            descricao: "Nesta atividade, estudamos o conceito de totalitarismo e suas principais características por meio do filme Toy Story 3, relacionando situações de poder, controle, manipulação e dominação aos conceitos trabalhados em sala.",
+            foto: "assets/toystory.png",
+            habilidades: ["H10 – Compreender as transformações no mundo do trabalho, geradas por mudanças na ordem econômica; H22 – Analisar, na perspectiva humana e social, as principais características e dinâmicas dos fluxos da sociedade; H26 – Comparar pontos de vista e ações práticas do indivíduo ou grupo social em diferentes contextos. H27 – Analisar hipóteses e questões ambientais, sociais, econômicas, políticas e culturais, a partir de leituras e debates."],
+            arquivos: ["https://canva.link/t72m3qnb5j6xl2b"],
+            critica: "A atividade foi importante para compreender os conceitos de totalitarismo de forma mais prática, relacionando poder, controle e dominação com situações apresentadas em Toy Story 3."
+        },
+        {
+            id: "ATIVIDADE-18",
+            materia: "Humanas",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Temas Contemporâneos",
+            descricao: "Nesta atividade, apresentamos o tema segregacionismo legal, estudando seu contexto, características e impactos sociais. Também analisamos como essas leis contribuíram para a desigualdade e a discriminação.",
+            foto: "assets/segregacionismolegal.png",
+            habilidades: ["H30 – Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas públicas; H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira e do mundo; H40 – Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade."],
+            arquivos: ["https://canva.link/v5rcnr8i700dqxn"],
+            critica: "A atividade foi importante para compreender como o segregacionismo legal contribuiu para a desigualdade e a discriminação, além de permitir uma reflexão crítica sobre seus impactos na sociedade."
+        },
+        {
+            id: "ATIVIDADE-19",
+            materia: "Matematica",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Apresentação Estatística",
+            descricao: "Nesta atividade, realizamos uma apresentação estatística utilizando tabelas, gráficos e medidas estatísticas para analisar e interpretar dados com o auxílio de recursos tecnológicos.",
+            foto: "assets/generomusical.png",
+            habilidades: ["C4 - Analisar e investigar dados e informações de natureza científica e social, articulando diferentes áreas do conhecimento, compreendendo representações gráficas e uso de modelos matemáticos, realizando inferências, previsões e tendências, para tomadas de decisão; H27 -Compreender informações estatísticas provenientes de naturezas distintas (social, econômica, política ou científica) e formular juízos com base nessas informações; H28 - Calcular medidas de tendência central e de dispersão de um conjunto de dados para aplicá-las e analisá-las em situações diversas no contexto das ciências, das tecnologias, das atividades pessoais e profissionais; H29- Construir tabelas e gráficos com recursos tecnológicos que permitam simplificar cálculos, facilitar a leitura e a compreensão das informações, para análise da realidade."],
+            arquivos: ["https://canva.link/wac3xal1fzlkbfo"],
+            critica: "A atividade ajudou a desenvolver a capacidade de interpretar dados e compreender melhor o uso de tabelas, gráficos e medidas estatísticas, além de mostrar como a tecnologia pode facilitar essa análise."
+        },
+        {
+            id: "ATIVIDADE-20",
+            materia: "IoT",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Acender Led",
+            descricao: "Nesta atividade, montamos um circuito com Arduino, tanto virtualmente quanto na prática, utilizando um LED e um resistor. Programamos o Arduino para controlar o LED, fazendo-o alternar entre ligado e desligado.",
+            foto: "assets/generomusical.png",
+            habilidades: ["C4 - Analisar e investigar dados e informações de natureza científica e social, articulando diferentes áreas do conhecimento, compreendendo representações gráficas e uso de modelos matemáticos, realizando inferências, previsões e tendências, para tomadas de decisão; H27 -Compreender informações estatísticas provenientes de naturezas distintas (social, econômica, política ou científica) e formular juízos com base nessas informações; H28 - Calcular medidas de tendência central e de dispersão de um conjunto de dados para aplicá-las e analisá-las em situações diversas no contexto das ciências, das tecnologias, das atividades pessoais e profissionais; H29- Construir tabelas e gráficos com recursos tecnológicos que permitam simplificar cálculos, facilitar a leitura e a compreensão das informações, para análise da realidade."],
+            arquivos: ["https://canva.link/wac3xal1fzlkbfo"],
+            critica: "A atividade ajudou a desenvolver a capacidade de interpretar dados e compreender melhor o uso de tabelas, gráficos e medidas estatísticas, além de mostrar como a tecnologia pode facilitar essa análise."
+        },
     ];
 
     const containerGrid = document.getElementById('portfolio-grid');
