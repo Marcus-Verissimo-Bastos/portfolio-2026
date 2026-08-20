@@ -194,7 +194,15 @@ document.addEventListener('DOMContentLoaded', () => {
             titulo: "Mural interativo",
             descricao: "Nesta atividade, participei da criação de um cartaz sobre a poluição, seus impactos ambientais e seus efeitos na saúde, destacando a importância da preservação do meio ambiente.",
             foto: "assets/mural.jpg",
-            habilidades: ["C2 –Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica; H11 – Empregar procedimentos e práticas de observação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza; C3 – Determinar os impactos das ações humanas nos ambientes, identificando suas causas e propondo soluções para a sua redução; H15 – Comparar propostas de intervenção ambiental aplicando conhecimentos científicos e tecnológicos, observando os riscos e benefícios de sua implementação; H18 – Identificar situações de risco ambiental na cidade onde reside; C4 - Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais; H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva."],
+            habilidades: [
+                "C2 –Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica",
+                "H11 – Empregar procedimentos e práticas de observação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza",
+                "C3 – Determinar os impactos das ações humanas nos ambientes, identificando suas causas e propondo soluções para a sua redução",
+                "H15 – Comparar propostas de intervenção ambiental aplicando conhecimentos científicos e tecnológicos, observando os riscos e benefícios de sua implementação",
+                "H18 – Identificar situações de risco ambiental na cidade onde reside",
+                "C4 - Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais",
+                "H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva"
+            ],
             arquivos: ["https://drive.google.com/file/d/1onvzTYeCPNKC020TsbtdFEJUDEUraAbj/view?usp=sharing"],
             critica: "A atividade ajudou na conscientização sobre a poluição e a preservação do meio ambiente."
         },
@@ -205,7 +213,15 @@ document.addEventListener('DOMContentLoaded', () => {
             titulo: "CARTILHA ELETRICIDADE E O CORPO HUMANO",
             descricao: "Nesta atividade, desenvolvemos uma cartilha sobre os efeitos da eletricidade no corpo humano, seus riscos, formas de prevenção e aplicações na saúde, utilizando textos e imagens de forma simples e acessível.",
             foto: "assets/cartilha.png",
-            habilidades: ["C1 - Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo; H3 - Inferir significado de termos técnico-científicos em textos de instrumentação ou de divulgação científica; H4 - Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito; C2 - Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica; H12 - Relacionar informações para construir modelos em ciência e tecnologia; C4 - Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais; H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva."],
+            habilidades: [
+                "C1 - Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo",
+                "H3 - Inferir significado de termos técnico-científicos em textos de instrumentação ou de divulgação científica",
+                "H4 - Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito",
+                "C2 - Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica",
+                "H12 - Relacionar informações para construir modelos em ciência e tecnologia",
+                "C4 - Compreender o funcionamento dos organismos vivos em geral e o ser humano em especial, considerando suas relações com o ambiente em que vivem, abordando aspectos físicos e socioculturais",
+                "H23 – Formular propostas de alcance individual ou coletivo, utilizando como critérios a preservação e a promoção da saúde individual e coletiva"
+            ],
             arquivos: ["https://drive.google.com/drive/folders/15FBuCzd_8c0-BjL8YuoKNmSpsxfo19Lf?usp=sharing"],
             critica: "A atividade me ajudou a entender os riscos da eletricidade e a importância da segurança, além de melhorar minha pesquisa e trabalho em equipe."
         },
@@ -216,7 +232,12 @@ document.addEventListener('DOMContentLoaded', () => {
             titulo: "Seminário sobre Estequiometria na Indústria",
             descricao: "Nesta atividade, estudamos como a estequiometria é utilizada na produção de ácido sulfúrico e sua importância nas áreas de fertilizantes e mineração. Também analisamos seu processo de fabricação, evolução industrial e a necessidade de controlar as emissões atmosféricas.",
             foto: "assets/producao.png",
-            habilidades: ["C2 - Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica; H6 - Compreender os conceitos relacionados à Física em seus diferentes ramos: Astronomia, Mecânica, Acústica, Óptica, Termologia, Calorimetria, Ondulatória, Eletricidade, Magnetismo e Física Moderna e Nuclear; H7 - Compreender os conceitos relacionados à Química nos seus diferentes ramos: Físico-química, Química orgânica e Química Geral; H9 - Explicar os conceitos de energia, matéria, vida e transformação para explicar fenômenos naturais e procedimentos tecnológicos."],
+            habilidades: [
+                "C2 - Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica",
+                "H6 - Compreender os conceitos relacionados à Física em seus diferentes ramos: Astronomia, Mecânica, Acústica, Óptica, Termologia, Calorimetria, Ondulatória, Eletricidade, Magnetismo e Física Moderna e Nuclear",
+                "H7 - Compreender os conceitos relacionados à Química nos seus diferentes ramos: Físico-química, Química orgânica e Química Geral",
+                "H9 - Explicar os conceitos de energia, matéria, vida e transformação para explicar fenômenos naturais e procedimentos tecnológicos"
+            ],
             arquivos: ["https://canva.link/jmdliqk4r1o3rie"],
             critica: "A atividade me ajudou a entender melhor a aplicação da estequiometria na indústria e sua importância na produção de ácido sulfúrico, além de ampliar meus conhecimentos sobre sustentabilidade e controle da poluição."
         },
@@ -238,7 +259,12 @@ document.addEventListener('DOMContentLoaded', () => {
             titulo: "Cinema e Totalitarismo",
             descricao: "Nesta atividade, estudamos o conceito de totalitarismo e suas principais características por meio do filme Toy Story 3, relacionando situações de poder, controle, manipulação e dominação aos conceitos trabalhados em sala.",
             foto: "assets/toystory.png",
-            habilidades: ["H10 – Compreender as transformações no mundo do trabalho, geradas por mudanças na ordem econômica; H22 – Analisar, na perspectiva humana e social, as principais características e dinâmicas dos fluxos da sociedade; H26 – Comparar pontos de vista e ações práticas do indivíduo ou grupo social em diferentes contextos. H27 – Analisar hipóteses e questões ambientais, sociais, econômicas, políticas e culturais, a partir de leituras e debates."],
+            habilidades: [
+                "H10 – Compreender as transformações no mundo do trabalho, geradas por mudanças na ordem econômica",
+                "H22 – Analisar, na perspectiva humana e social, as principais características e dinâmicas dos fluxos da sociedade",
+                "H26 – Comparar pontos de vista e ações práticas do indivíduo ou grupo social em diferentes contextos",
+                "H27 – Analisar hipóteses e questões ambientais, sociais, econômicas, políticas e culturais, a partir de leituras e debates"
+            ],
             arquivos: ["https://canva.link/t72m3qnb5j6xl2b"],
             critica: "A atividade foi importante para compreender os conceitos de totalitarismo de forma mais prática, relacionando poder, controle e dominação com situações apresentadas em Toy Story 3."
         },
@@ -249,7 +275,11 @@ document.addEventListener('DOMContentLoaded', () => {
             titulo: "Temas Contemporâneos",
             descricao: "Nesta atividade, apresentamos o tema segregacionismo legal, estudando seu contexto, características e impactos sociais. Também analisamos como essas leis contribuíram para a desigualdade e a discriminação.",
             foto: "assets/segregacionismolegal.png",
-            habilidades: ["H30 – Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas públicas; H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira e do mundo; H40 – Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade."],
+            habilidades: [
+                "H30 – Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas públicas",
+                "H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira e do mundo",
+                "H40 – Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade"
+            ],
             arquivos: ["https://canva.link/v5rcnr8i700dqxn"],
             critica: "A atividade foi importante para compreender como o segregacionismo legal contribuiu para a desigualdade e a discriminação, além de permitir uma reflexão crítica sobre seus impactos na sociedade."
         },
@@ -260,7 +290,12 @@ document.addEventListener('DOMContentLoaded', () => {
             titulo: "Apresentação Estatística",
             descricao: "Nesta atividade, realizamos uma apresentação estatística utilizando tabelas, gráficos e medidas estatísticas para analisar e interpretar dados com o auxílio de recursos tecnológicos.",
             foto: "assets/generomusical.png",
-            habilidades: ["C4 - Analisar e investigar dados e informações de natureza científica e social, articulando diferentes áreas do conhecimento, compreendendo representações gráficas e uso de modelos matemáticos, realizando inferências, previsões e tendências, para tomadas de decisão; H27 -Compreender informações estatísticas provenientes de naturezas distintas (social, econômica, política ou científica) e formular juízos com base nessas informações; H28 - Calcular medidas de tendência central e de dispersão de um conjunto de dados para aplicá-las e analisá-las em situações diversas no contexto das ciências, das tecnologias, das atividades pessoais e profissionais; H29- Construir tabelas e gráficos com recursos tecnológicos que permitam simplificar cálculos, facilitar a leitura e a compreensão das informações, para análise da realidade."],
+            habilidades: [
+                "C4 - Analisar e investigar dados e informações de natureza científica e social, articulando diferentes áreas do conhecimento, compreendendo representações gráficas e uso de modelos matemáticos, realizando inferências, previsões e tendências, para tomadas de decisão",
+                "H27 - Compreender informações estatísticas provenientes de naturezas distintas (social, econômica, política ou científica) e formular juízos com base nessas informações",
+                "H28 - Calcular medidas de tendência central e de dispersão de um conjunto de dados para aplicá-las e analisá-las em situações diversas no contexto das ciências, das tecnologias, das atividades pessoais e profissionais",
+                "H29 - Construir tabelas e gráficos com recursos tecnológicos que permitam simplificar cálculos, facilitar a leitura e a compreensão das informações, para análise da realidade"
+            ],
             arquivos: ["https://canva.link/wac3xal1fzlkbfo"],
             critica: "A atividade ajudou a desenvolver a capacidade de interpretar dados e compreender melhor o uso de tabelas, gráficos e medidas estatísticas, além de mostrar como a tecnologia pode facilitar essa análise."
         },
@@ -269,11 +304,97 @@ document.addEventListener('DOMContentLoaded', () => {
             materia: "IoT",
             trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
             titulo: "Acender Led",
-            descricao: "Nesta atividade, montamos um circuito com Arduino, tanto virtualmente quanto na prática, utilizando um LED e um resistor. Programamos o Arduino para controlar o LED, fazendo-o alternar entre ligado e desligado.",
-            foto: "assets/generomusical.png",
-            habilidades: ["C4 - Analisar e investigar dados e informações de natureza científica e social, articulando diferentes áreas do conhecimento, compreendendo representações gráficas e uso de modelos matemáticos, realizando inferências, previsões e tendências, para tomadas de decisão; H27 -Compreender informações estatísticas provenientes de naturezas distintas (social, econômica, política ou científica) e formular juízos com base nessas informações; H28 - Calcular medidas de tendência central e de dispersão de um conjunto de dados para aplicá-las e analisá-las em situações diversas no contexto das ciências, das tecnologias, das atividades pessoais e profissionais; H29- Construir tabelas e gráficos com recursos tecnológicos que permitam simplificar cálculos, facilitar a leitura e a compreensão das informações, para análise da realidade."],
-            arquivos: ["https://canva.link/wac3xal1fzlkbfo"],
+            descricao: "Nesta atividade, montamos um circuito com Arduino, tanto virtualmente quanto fisicamente, utilizando um LED e um resistor. Programamos o dispositivo para fazer o LED piscar, alternando entre ligado e desligado.",
+            foto: "assets/led.jpg",
+            habilidades: [
+                "H01: Reconhecer especificações técnicas e paradigmas de IoT",
+                "H02: Integrar dispositivos para coleta automática de dados",
+                "H03: Integrar dispositivos de comunicação de dados",
+                "H04: Reconhecer especificações de sensoriamento e parametrização",
+                "H05: Integrar projeto orientado a sensoriamento e controle"
+            ],
+            arquivos: ["https://drive.google.com/drive/folders/1-Nr5JFU_1V2QFEFDY5GGwnbWfq0RZ_PX?usp=sharing"],
             critica: "A atividade ajudou a desenvolver a capacidade de interpretar dados e compreender melhor o uso de tabelas, gráficos e medidas estatísticas, além de mostrar como a tecnologia pode facilitar essa análise."
+        },
+        {
+            id: "ATIVIDADE-21",
+            materia: "Linguagens",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Que tipo de arte você consome?",
+            descricao: "Nesta atividade, produzimos um texto em inglês sobre nosso artista, filme e música favoritos, praticando o Simple Past e utilizando imagens para complementar o trabalho.",
+            foto: "assets/favorite.png",
+            habilidades: ["H25"],
+            arquivos: ["https://docs.google.com/document/d/1cfkTE-8PIP1T05-4quzEYhWxxkcS8zU32HNb9l_zeg4/edit?usp=sharing"],
+            critica: "A atividade ajudou a aprimorar a escrita em inglês e o uso do Simple Past, além de desenvolver a capacidade de pesquisar, organizar informações e expressar opiniões pessoais de forma clara."
+        },
+        {
+            id: "ATIVIDADE-22",
+            materia: "Linguagens",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Red1000",
+            descricao: "Nesta atividade, produzimos uma redação no modelo ENEM, desenvolvendo argumentos sobre um tema proposto e praticando a estrutura dissertativo-argumentativa.",
+            foto: "assets/red1000.png",
+            habilidades: ["H22"],
+            arquivos: ["https://drive.google.com/file/d/1AgI7gGSxmCVkHET62o4Em4PGlLk6XlUj/view?usp=sharing"],
+            critica: "A atividade ajudou a aprimorar a escrita, a argumentação e a organização das ideias, além de desenvolver estratégias para a produção de redações no modelo ENEM."
+        },
+        {
+            id: "ATIVIDADE-23",
+            materia: "Linguagens",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Manifesto Inteligência Artificial",
+            descricao: "Nesta atividade, produzimos em grupo um manifesto contemporâneo sobre inteligência artificial, criando um roteiro e um vídeo com argumentos e frases de impacto sobre seus impactos na sociedade.",
+            foto: "assets/manifesto.png",
+            habilidades: ["H3", "H23"],
+            arquivos: ["https://youtu.be/cU8rpPaXr4U?si=23N0lpEzFeW7Ybm5"],
+            critica: "A atividade ajudou a desenvolver a criatividade e a argumentação, além de estimular uma reflexão crítica sobre os impactos da inteligência artificial na sociedade."
+        },
+        {
+            id: "ATIVIDADE-24",
+            materia: "IoT",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Acender Led com Botão",
+            descricao: "Nesta atividade, aprendemos a utilizar um push button com Arduino, simulando um circuito no Tinkercad para controlar um LED e compreender como sinais físicos podem ser transformados em comandos digitais.",
+            foto: "assets/led2.jpg",
+            habilidades: [
+                "H01: Reconhecer especificações técnicas e paradigmas de IoT",
+                "H02: Integrar dispositivos para coleta automática de dados",
+                "H03: Integrar dispositivos de comunicação de dados",
+                "H04: Reconhecer especificações de sensoriamento e parametrização",
+                "H05: Integrar projeto orientado a sensoriamento e controle"
+            ],
+            arquivos: ["https://drive.google.com/drive/folders/1izRlU1vwUB-SGXICta9P_UrB3AYP4pLv?usp=sharing"],
+            critica: "A atividade ajudou a compreender melhor o funcionamento do push button e sua integração com o Arduino, além de mostrar na prática como sinais físicos podem ser utilizados para controlar componentes digitais."
+        },
+        {
+            id: "ATIVIDADE-25",
+            materia: "IoT",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Semáforo",
+            descricao: "Nesta atividade, montamos um semáforo utilizando Arduino UNO, protoboard, LEDs, resistores e jumpers. Programamos os LEDs para acender e apagar em uma sequência, simulando o funcionamento de um semáforo.",
+            foto: "assets/led3.png",
+            habilidades: [
+                "H01: Reconhecer especificações técnicas e paradigmas de IoT",
+                "H02: Integrar dispositivos para coleta automática de dados",
+                "H03: Integrar dispositivos de comunicação de dados",
+                "H04: Reconhecer especificações de sensoriamento e parametrização",
+                "H05: Integrar projeto orientado a sensoriamento e controle"
+            ],
+            arquivos: ["https://drive.google.com/drive/folders/1a0fCjSqicHC-LHE305905pr7rL9dgo35?usp=sharing"],
+            critica: "A atividade ajudou a compreender melhor a programação do Arduino e a montagem de circuitos, além de desenvolver a lógica de programação por meio da simulação de um semáforo."
+        },
+        {
+            id: "ATIVIDADE-26",
+            materia: "Banco de Dados",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Desafio BP",
+            descricao: "Nesta atividade, desenvolvemos em equipe um gateway de pagamentos utilizando Node.js, React e SQLite. O projeto simulou um sistema real de pagamentos, envolvendo cobranças, aplicação de taxas, cálculo de juros e controle de limites por cartão.",
+            foto: "assets/desafioBP.png",
+            habilidades: [
+                "--",
+            ],
+            arquivos: ["https://desafio-bp.netlify.app/"],
+            critica: "O projeto ajudou a desenvolver conhecimentos em programação e integração entre sistemas, além de proporcionar uma experiência prática na criação de uma solução semelhante às utilizadas no mercado."
         },
     ];
 
@@ -336,7 +457,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // =======================================================================
 
     // Agora sim nós procuramos pelos cards, porque eles acabaram de ser criados!
-    const cards = document.querySelectorAll('.card');
+    // Escopado ao portfolio-grid para não pegar os cards de "Portfólios Antigos",
+    // que não têm data-materia/data-trimestre e seriam escondidos pelos filtros.
+    const cards = containerGrid.querySelectorAll('.card');
     const botoesAbrir = document.querySelectorAll('.btn-abrir-modal');
     const revealElements = document.querySelectorAll('.scroll-reveal');
 
