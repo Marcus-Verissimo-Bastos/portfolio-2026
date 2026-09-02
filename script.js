@@ -396,6 +396,19 @@ document.addEventListener('DOMContentLoaded', () => {
             arquivos: ["https://desafio-bp.netlify.app/"],
             critica: "O projeto ajudou a desenvolver conhecimentos em programação e integração entre sistemas, além de proporcionar uma experiência prática na criação de uma solução semelhante às utilizadas no mercado."
         },
+        {
+            id: "ATIVIDADE-27",
+            materia: "Desenvolvimento de Sistemas",
+            trimestre: 2, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Desafio BP - GitHub",
+            descricao: "Nesta atividade, desenvolvemos em equipe um gateway de pagamentos utilizando Node.js, React e SQLite. O projeto simulou um sistema real de pagamentos, envolvendo cobranças, aplicação de taxas, cálculo de juros e controle de limites por cartão.",
+            foto: "assets/desafioBP.png",
+            habilidades: [
+                "--",
+            ],
+            arquivos: ["https://github.com/Marcus-Verissimo-Bastos/desafio-bp"],
+            critica: "O projeto ajudou a desenvolver conhecimentos em programação e integração entre sistemas, além de proporcionar uma experiência prática na criação de uma solução semelhante às utilizadas no mercado."
+        },
     ];
 
     const containerGrid = document.getElementById('portfolio-grid');
@@ -422,7 +435,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 "linguagens": "languages",
                 "banco-de-dados": "database",
                 "modelagem-de-sistemas": "systems",
-                "iot": "iot"
+                "iot": "iot",
+                "desenvolvimento-de-sistemas": "systems-development"
             };
             const classeMateria = classesCSS[materiaFiltrada] || materiaFiltrada;
 
