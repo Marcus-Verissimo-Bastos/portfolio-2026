@@ -409,6 +409,141 @@ document.addEventListener('DOMContentLoaded', () => {
             arquivos: ["https://github.com/Marcus-Verissimo-Bastos/desafio-bp"],
             critica: "O projeto ajudou a desenvolver conhecimentos em programação e integração entre sistemas, além de proporcionar uma experiência prática na criação de uma solução semelhante às utilizadas no mercado."
         },
+        {
+            id: "ATIVIDADE-28",
+            materia: "Linguagens",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Narrativas hiperlinks - Secos e Molhados",
+            descricao: "Nesta atividade, desenvolvemos um site com uma narrativa investigativa interativa inspirada no álbum de 1973 da banda Secos & Molhados. Criamos personagens, pistas, diferentes caminhos e finais para a história, utilizando elementos das músicas e do contexto histórico da época.",
+            foto: "assets/desafioBP.png",
+            habilidades: [
+                "C3","H15", "C4", "H22"
+            ],
+            arquivos: ["-"],
+            critica: "A atividade foi interessante por unir tecnologia, música e criatividade, além de permitir desenvolver habilidades de programação e criação de sites. Também ajudou a compreender melhor o contexto histórico da época e a importância de criar experiências interativas para o usuário."        },
+        {
+            id: "ATIVIDADE-29",
+            materia: "Linguagens",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Redação",
+            descricao: "Nesta atividade, produzimos uma redação no modelo ENEM, desenvolvendo argumentos sobre um tema proposto e praticando a estrutura dissertativo-argumentativa.",
+            foto: "assets/redacao2.png",
+            habilidades: [
+                "C4", "H22"
+            ],
+            arquivos: ["espelho_correcao (1).pdf"],
+            critica: "A atividade foi interessante por unir tecnologia, música e criatividade, além de permitir desenvolver habilidades de programação e criação de sites. Também ajudou a compreender melhor o contexto histórico da época e a importância de criar experiências interativas para o usuário."        
+        },
+        {
+            id: "ATIVIDADE-30",
+            materia: "Matematica",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Ciclo Trigonométrico",
+            descricao: "Nesta atividade, desenvolvemos um ciclo trigonométrico interativo com o objetivo de facilitar o aprendizado de Matemática. O projeto envolveu pesquisa, planejamento e construção de um material que apresenta ângulos, quadrantes, graus, radianos, seno, cosseno e tangente.",
+            foto: "assets/circulo-trigonometrico.png",
+            habilidades: [
+                "C2", "H5", "H16"
+            ],
+            arquivos: ["https://canva.link/rjeerfzpfn24qh5"],
+            critica: "A atividade foi interessante por transformar conceitos matemáticos em algo prático e interativo. Além de reforçar os conhecimentos sobre trigonometria, ajudou a desenvolver a criatividade, o trabalho em equipe e a capacidade de criar um material que também pode auxiliar outros estudantes no aprendizado."        
+        },
+        {
+            id: "ATIVIDADE-31",
+            materia: "Natureza",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Ciclos Biogeoquímicos",
+            descricao: "Nesta atividade, pesquisamos os impactos de problemas ambientais nos ciclos biogeoquímicos, identificando suas causas, consequências e possíveis soluções. Também buscamos casos reais semelhantes e organizamos as informações em um painel ou apresentação.",
+            foto: "assets/-",
+            habilidades: [
+                "C1- Compreender as ciências naturais e as tecnologias como construções humanas associadas à cultura dos povos e suas visões de mundo.",
+                "H4- Identificar, em textos, diagramas, gráficos, imagens e tabelas, informações relevantes para compreender um fenômeno ou conceito relacionado às Ciências da Natureza.",
+                "C2 – Aplicar os conceitos fundamentais e estruturas procedimentais das Ciências da Natureza na explicação de fenômenos cotidianos, bem como dominar processos e práticas da investigação científica.",
+                "H11- Empregar procedimentos e práticas de observação, levantamento de hipótese, experimentação, coleta de dados e conclusões para resolução de problemas relacionados às Ciências da Natureza.",
+                "C5 – Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos.",
+                "H24- Descrever as propriedades físicas, químicas e/ou biológicas dos materiais relacionando-os às finalidades às quais se destinam."
+            ],
+            arquivos: ["-"],
+            critica: "A atividade foi importante para compreender como as ações humanas podem afetar o equilíbrio da natureza. Além de ampliar os conhecimentos sobre os ciclos biogeoquímicos, ajudou a desenvolver a consciência ambiental e a perceber a importância de adotar práticas mais sustentáveis."        
+        },
+        {
+            id: "ATIVIDADE-33",
+            materia: "Natureza",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Infográfico - Magenetismo no Mundo Real",
+            descricao: "Nesta atividade, pesquisamos como o magnetismo está presente em dispositivos tecnológicos do nosso cotidiano. Escolhemos um dispositivo, estudamos seu funcionamento, a participação dos ímãs e da corrente elétrica e apresentamos as informações em um infográfico.",
+            foto: "assets/infografico.png",
+            habilidades: [
+                "C5 - Determinar as características das tecnologias associadas às Ciências da Natureza aplicadas em diferentes serviços ou contextos produtivos: indústria, manufatura, agricultura, agroindústria, extrativismo.",
+                "H26 - Utilizar manuais para conhecer os processos de instalação e operação de diferentes equipamentos.",
+                "H27 - Executar testes de controle para a comparação de serviços, materiais e produtos, utilizando parâmetros como custo e eficiência, empregabilidade, efeito colateral, riscos e benefícios.",
+                "H28 - Reconhecer e utilizar nomenclatura e códigos científicos e tecnológicos para caracterizar materiais, substâncias e processos."
+            ],
+            arquivos: ["https://drive.google.com/file/d/15L-CSJ7F-2BYWZETn1uxsC1YKg5nvpeE/view?usp=sharing"],
+            critica: "A atividade foi interessante por mostrar como o magnetismo é aplicado em diversas tecnologias que utilizamos no dia a dia. A pesquisa ajudou a compreender melhor os campos magnéticos e sua importância no funcionamento de equipamentos, além de desenvolver habilidades de pesquisa e apresentação."        
+        },
+        {
+            id: "ATIVIDADE-34",
+            materia: "Natureza",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Ebook - Óleos Essenciais",
+            descricao: "Nesta atividade, realizamos pesquisas sobre uma planta e as substâncias presentes em seu óleo essencial, dando continuidade à construção de um e-book em grupo. Também acompanhamos o processo de extração do óleo essencial, registrando os materiais, as etapas e os resultados por meio de fotografias.",
+            foto: "assets/oleos-essenciais.png",
+            habilidades: [
+                "H12 – Relacionar informações para construir modelos em Ciência e Tecnologia.",
+                "H24 – Descrever propriedades físicas, químicas e/ou biológicas dos materiais, relacionando-as às suas finalidades.",
+                "H25 – Identificar matérias-primas e etapas de transformação, descrevendo processos físicos, químicos e/ou biológicos."
+            ],
+            arquivos: ["https://docs.google.com/document/d/1InA4mbcKsOW6oAdlfVkNrskQqyrbdwW5XDNL3oDHzNU/edit?tab=t.0"],
+            crítica: "A atividade foi interessante por permitir conhecer melhor as propriedades das plantas e suas aplicações, além de relacionar a teoria da Química Orgânica com uma experiência prática. Também ajudou a desenvolver habilidades de pesquisa, organização e trabalho em equipe."        
+        },
+        {
+            id: "ATIVIDADE-35",
+            materia: "Humanas",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "República Liberal: Brasília",
+            descricao: "Nesta atividade, criamos um projeto para uma nova capital brasileira, definindo seu nome, localização, planejamento urbano e principais edifícios públicos. Também desenvolvemos ideias para áreas como segurança, educação, saúde e cultura, elaborando uma justificativa para as escolhas feitas.",
+            foto: "assets/república-liberal.png",
+            habilidades: [
+                "H36 – Propor interpretações e soluções para problemas identificados no contexto social brasileiro.",
+                "H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira.",
+                "H40 – Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade."
+            ],
+            arquivos: ["https://canva.link/39pfcywiydc8tw4"],
+            crítica: "A atividade foi interessante por estimular a criatividade e o pensamento crítico, permitindo imaginar soluções para melhorar a organização das cidades brasileiras. Também ajudou a compreender a importância do planejamento urbano e das instituições públicas para o desenvolvimento do país."        
+        },
+        {
+            id: "ATIVIDADE-36",
+            materia: "Humanas",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Juri Simulado - Era Vargas",
+            descricao: "Nesta atividade, participamos de um júri simulado sobre a Era Vargas, analisando as ações do governo em diferentes áreas, como economia, direitos trabalhistas, propaganda, censura e repressão política. A atividade foi organizada em rodadas, com advogados de defesa, promotores, testemunhas, juízes e júri popular.",
+            foto: "assets/juri.webp",
+            habilidades: [
+                "H30 - Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas públicas.",
+                "H27 - Analisar hipóteses e questões ambientais, sociais, econômicas, políticas e culturais, a partir de leituras e debates.",
+                "H26 - Comparar pontos de vista e ações sobre práticas do indivíduo ou grupo social em diferentes contextos."
+            ],
+            arquivos: ["https://drive.google.com/file/d/1ZkXTlz7dw50b2a6-arccK37L9aM8XC8y/view?usp=sharing"],
+            crítica: "A atividade foi interessante por permitir conhecer diferentes pontos de vista sobre a Era Vargas, desenvolvendo o pensamento crítico e a argumentação. Também ajudou a compreender melhor os acontecimentos históricos e a importância de analisar os impactos das decisões políticas na sociedade."        
+        },
+        {
+            id: "ATIVIDADE-37",
+            materia: "Humanas",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Guerra Fria",
+            descricao: "Nesta atividade, realizamos uma pesquisa sobre a Guerra Fria, abordando as disputas políticas, econômicas, militares e ideológicas entre Estados Unidos e União Soviética. Organizamos as informações em uma apresentação no Canva, incluindo personagens históricos, conflitos, ditaduras, armamentos, atletas e comparações entre as duas potências.",
+            foto: "assets/guerra-fria.webp",
+            habilidades: [
+                "C5",
+                "H28 – Analisar as diversas fontes de informação e a influência na formação da opinião do indivíduo e na construção da vida em sociedade.",
+                "H30 – Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas públicas.",
+                "H32 – Relacionar ética, moral, cidadania e democracia na organização das sociedades.",
+                "C6",
+                "H39 – Relacionar o papel das instituições sociais às soluções para problemas políticos, econômicos, sociais e ambientais no contexto da sociedade brasileira.",
+                "H40 – Analisar o processo de formação das instituições sociais e políticas, compreendendo seu papel na sociedade."
+            ],
+            arquivos: ["https://canva.link/idvv1m5iskd6mw8"],
+            crítica: "A atividade foi importante para compreender melhor os conflitos e as disputas que marcaram o período da Guerra Fria. A pesquisa ajudou a desenvolver o pensamento crítico e a perceber como as rivalidades entre as superpotências influenciaram a política, a economia e a sociedade mundial."        },
     ];
 
     const containerGrid = document.getElementById('portfolio-grid');
