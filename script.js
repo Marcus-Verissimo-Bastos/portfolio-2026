@@ -415,11 +415,11 @@ document.addEventListener('DOMContentLoaded', () => {
             trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
             titulo: "Narrativas hiperlinks - Secos e Molhados",
             descricao: "Nesta atividade, desenvolvemos um site com uma narrativa investigativa interativa inspirada no álbum de 1973 da banda Secos & Molhados. Criamos personagens, pistas, diferentes caminhos e finais para a história, utilizando elementos das músicas e do contexto histórico da época.",
-            foto: "assets/desafioBP.png",
+            foto: "assets/secosemolhados.png",
             habilidades: [
                 "C3","H15", "C4", "H22"
             ],
-            arquivos: ["-"],
+            arquivos: ["https://silverwhisper.netlify.app/"],
             critica: "A atividade foi interessante por unir tecnologia, música e criatividade, além de permitir desenvolver habilidades de programação e criação de sites. Também ajudou a compreender melhor o contexto histórico da época e a importância de criar experiências interativas para o usuário."        },
         {
             id: "ATIVIDADE-29",
@@ -544,6 +544,17 @@ document.addEventListener('DOMContentLoaded', () => {
             ],
             arquivos: ["https://canva.link/idvv1m5iskd6mw8"],
             crítica: "A atividade foi importante para compreender melhor os conflitos e as disputas que marcaram o período da Guerra Fria. A pesquisa ajudou a desenvolver o pensamento crítico e a perceber como as rivalidades entre as superpotências influenciaram a política, a economia e a sociedade mundial."        },
+        {
+            id: "ATIVIDADE-38",
+            materia: "Banco de Dados",
+            trimestre: 3, // Adicionei um trimestre falso aqui só para o JS não quebrar
+            titulo: "Hackaton",
+            descricao: "Participei do Desafio Florianópolis (Hackathon), desenvolvendo uma proposta estruturada pela matriz 5W2H e apresentada em formato Pitch.",
+            foto: "assets/hackaton.webp",
+            habilidades: ['--'
+            ],
+            arquivos: ["--8"],
+            crítica: "A atividade foi importante para compreender a tecnologia e o trabalho em equipe para criacao de projetos inovadores. A participação no Hackathon ajudou a desenvolver habilidades de pesquisa, planejamento e apresentação, além de estimular a criatividade e a colaboração entre os participantes.".},
     ];
 
     const containerGrid = document.getElementById('portfolio-grid');
