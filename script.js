@@ -554,7 +554,7 @@ document.addEventListener('DOMContentLoaded', () => {
             habilidades: ['--'
             ],
             arquivos: ["--8"],
-            crítica: "A atividade foi importante para compreender a tecnologia e o trabalho em equipe para criacao de projetos inovadores. A participação no Hackathon ajudou a desenvolver habilidades de pesquisa, planejamento e apresentação, além de estimular a criatividade e a colaboração entre os participantes.".},
+            crítica: "A atividade foi importante para compreender a tecnologia e o trabalho em equipe para criacao de projetos inovadores. A participação no Hackathon ajudou a desenvolver habilidades de pesquisa, planejamento e apresentação, além de estimular a criatividade e a colaboração entre os participantes."},
     ];
 
     const containerGrid = document.getElementById('portfolio-grid');
