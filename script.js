@@ -553,7 +553,7 @@ document.addEventListener('DOMContentLoaded', () => {
             foto: "assets/hackaton.webp",
             habilidades: ['--'
             ],
-            arquivos: ["--8"],
+            arquivos: ["https://canva.link/3w5irhydxs0igbe"],
             crítica: "A atividade foi importante para compreender a tecnologia e o trabalho em equipe para criacao de projetos inovadores. A participação no Hackathon ajudou a desenvolver habilidades de pesquisa, planejamento e apresentação, além de estimular a criatividade e a colaboração entre os participantes."},
     ];
 
